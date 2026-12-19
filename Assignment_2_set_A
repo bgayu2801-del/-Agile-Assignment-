@@ -1,0 +1,25 @@
+# Assignment A
+
+## 1. Stakeholder Identification
+
+| Stakeholder | Role | Responsibility |
+|---|---|---|
+| Admin | Administrator | Manages the system |
+| User | Customer | Uses the system |
+| Developer | Programmer | Develops the system |
+| Tester | Quality Analyst | Tests the system |
+| Project Manager | Manager | Manages the project |
+
+## 2. User Story Creation
+
+1. As an admin, I want to manage users, so that I can control system access.
+
+2. As a user, I want to register, so that I can access the system.
+
+3. As a user, I want to log in, so that my account remains secure.
+
+4. As a user, I want to update my profile, so that my information stays updated.
+
+5. As an admin, I want to generate reports, so that I can monitor system activities.
+
+6. As a developer, I want to maintain the system, so that it works efficiently.
