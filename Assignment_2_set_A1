@@ -1,0 +1,67 @@
+Assignment A
+Project: Library Management System
+1. Stakeholder Identification
+
+Stakeholders are individuals or groups who are involved in or affected by the Library Management System. The following are the main stakeholders:
+
+Sr. No.	Stakeholder	Role	Responsibility
+1	Administrator	System Manager	Manages users, controls system access, and monitors overall activities.
+2	Librarian	Library Manager	Adds, updates, deletes, and manages book records.
+3	Student	System User	Searches, borrows, and returns books.
+4	Faculty	System User	Searches and borrows books for teaching and research purposes.
+5	Developer	Software Developer	Designs, develops, and maintains the library management system.
+6	Tester	Quality Assurance	Tests the system and identifies errors or bugs.
+7	Project Manager	Project Coordinator	Plans, manages, and monitors project development.
+2. User Story Creation
+
+User stories describe the requirements and expectations of different users from the system.
+
+The following are 10 user stories for the Library Management System using the standard Agile format.
+
+1. User Registration
+
+As a student, I want to register an account, so that I can access the library management system.
+
+2. User Login
+
+As a student, I want to log in using my credentials, so that I can securely access my account.
+
+3. Search Books
+
+As a student, I want to search for books by title or author, so that I can easily find the books I need.
+
+4. Borrow Books
+
+As a student, I want to borrow available books, so that I can read them for my studies.
+
+5. Return Books
+
+As a student, I want to return borrowed books, so that other students can borrow them.
+
+6. Manage Books
+
+As a librarian, I want to add, update, and delete book records, so that the library database remains accurate.
+
+7. Track Books
+
+As a librarian, I want to track issued and returned books, so that I can manage book availability.
+
+8. Calculate Fines
+
+As a librarian, I want the system to calculate late return fines automatically, so that fine management becomes easier.
+
+9. Generate Reports
+
+As an administrator, I want to generate library reports, so that I can monitor library activities.
+
+10. Manage Users
+
+As an administrator, I want to manage student and librarian accounts, so that I can control system access.
+
+3. Conclusion
+
+Stakeholder identification helps us understand the roles and responsibilities of everyone involved in the Library Management System.
+
+User stories help developers understand user requirements and develop a system according to user needs.
+
+Agile methodology makes software development more organized, flexible, and user-friendly.
